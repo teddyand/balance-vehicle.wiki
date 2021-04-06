@@ -17,20 +17,23 @@
 >等新教育模式，使学生具有较强的信息意识与创新意识，养成数字化学习习惯，具备重视信息安全、遵守信息社会伦理道德与法律
 >法规的素养。
 >
->奥巴玛退休时才56岁，特朗普上台已经70，人生从何时都不晚！！想想，日本和中国一个战败国，一个胜利国。为什么现在分列美国的第一，二债权国，经济取得长足发展的原因是
+>奥巴玛退休时才56岁，特朗普上台已经70，人生从何时起步都不晚！！想想，日本和中国一个战败国，一个胜利国。为什么现在分列美国的第一，二债权国，经济取得长足发展的原因是
 >因为两国都具有极强危机感，一个不想因为战败而甘居人后，一个不想再遭受苦难而奋勇向前。碰到挫折不可怕，可怕的是之后采
->取什么样的态度?!再次要感谢[爱未来创客科技有限公司](http://u.boosj.com/space/3691995)，是他们让我发现了机器人教育这一方兴未艾的领域和一些有着相同愿望的人们，没有他们就没有本文。
+>取什么样的态度?!再次要感谢[爱未来创客科技有限公司](http://u.boosj.com/space/3691995)，是他们让我发现了机器人教育这一方兴未艾的领域和一些有着相同愿望的人们，没有他们就没有“圆满一号”。
 
+圆满一词起于佛教用语，表示忏悔结束，功德完满。
+圆满一号具有多种编程环境，arduino、mblock‥‥ 。具有充电接口、编程下载接口、蓝牙遥控接口、红外循线接口、超声蔽障接口。适合十岁以上年龄人群的娱乐、教学、实验……等多种需要。
 ### arduino.jpg 
 [[images/6c9990bbb34dbef5195f69ad20ca183b64601277/arduino.jpg]]
-
-### clever_pro.jpg 
+[arduino主页](https://www.arduino.cc/)
+### clever_pro.jpg
 [[images/6c9990bbb34dbef5195f69ad20ca183b64601277/clever_pro.jpg]]
+[mblock主页](https://mblock.makeblock.com/en-us/)
 
 ### completeness.jpg 
 [[images/6c9990bbb34dbef5195f69ad20ca183b64601277/completeness.jpg]]
 
-[圆满一号视频](https://mp.weixin.qq.com/s/lyUVf8Sz5LZWG-8bcWuVLQ) 
+上图为圆满一号充电中；[视频为圆满一号经mblock编程下载后运行测试](https://mp.weixin.qq.com/s/lyUVf8Sz5LZWG-8bcWuVLQ) 
 
 [Prior revision (only when viewing history)](#<Rugged::Commit:0x0a40c7d4>)
 
