@@ -1,5 +1,5 @@
 GEM
-  remote: https://rubygems.org/
+  remote: https://gems.ruby-china.com/
   specs:
     charlock_holmes (0.7.7)
     diff-lcs (1.4.4)
@@ -28,7 +28,7 @@ GEM
       rack
     rouge (1.11.1)
     rubyzip (1.1.7)
-    rugged (0.23.3)
+    rugged (1.6.3)
     sanitize (2.1.1)
       nokogiri (>= 1.4.4)
     sinatra (1.4.5)
@@ -44,7 +44,7 @@ PLATFORMS
 DEPENDENCIES
   gollum-lib (= 4.1.0)
   rubyzip (= 1.1.7)
-  rugged (~> 0.23.2)
+  rugged (~> 1.2)
   sinatra (= 1.4.5)
 
 BUNDLED WITH
